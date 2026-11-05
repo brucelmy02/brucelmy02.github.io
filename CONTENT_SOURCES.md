@@ -1,6 +1,6 @@
 # Content provenance
 
-Primary source: resume.pdf supplied by the user, read on 2026-09-28. The current portrait was supplied by the user on 2026-11-04 and is stored unchanged as assets/img/profile-20261104.jpg, replacing the previous portrait.
+Primary source: resume.pdf supplied by the user, read on 2026-09-28. The current portrait was supplied by the user on 2026-10-04 and is stored unchanged as assets/img/profile.jpg. It was restored on 2026-11-05 at the user’s request.
 
 - Profile, education, experience, paper status and contribution roles: resume.pdf.
 - ICML 2026 status for CaMB-Diff follows the resume; the arXiv record does not state acceptance.

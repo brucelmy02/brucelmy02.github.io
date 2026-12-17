@@ -30,6 +30,7 @@ My name is Muyu Liu (柳沐雨 in Chinese). I am currently pursuing an M.S. degr
 
 ## News
 
+- **[Dec 2026]** FrameFold was accepted to **ICLR 2027**!
 - **[May 2026]** Two papers accepted to **ICML 2026**!
 
 {% include_relative _includes/publications.md %}

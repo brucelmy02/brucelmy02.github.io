@@ -44,14 +44,14 @@
     {
       "title": "FrameFold: Response-Guided KV Cache Consolidation for Autoregressive Long Video Generation",
       "authors": "<strong>Muyu Liu</strong>, Mingming Liu, Hong Gu, Yuyao Zhang, Qin Lu",
-      "conference": "Preprint, 2026",
+      "conference": "ICLR 2027",
       "notes": "First author",
       "pdf": "https://arxiv.org/abs/2610.14568",
       "image": "./assets/img/publications/framefold.png",
       "image_alt": "FrameFold method overview: response-guided selection and construction of shared KV cache representatives.",
       "image_width": 1197,
       "image_height": 432,
-      "conference_short": "Preprint",
+      "conference_short": "ICLR 2027",
       "website": "https://vivocameraresearch.github.io/FrameFold-Webpage/dist/",
       "date": "2026-10-10"
     },
